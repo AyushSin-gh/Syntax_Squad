@@ -1,0 +1,12 @@
+.env
+backend/.env
+
+__pycache__/
+*.pyc
+
+backend/uploads/
+backend/graphify-out/
+graphify-out/
+
+backend/venv/
+frontend/node_modules/

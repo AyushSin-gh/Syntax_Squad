@@ -1,0 +1,4 @@
+/* App-level overrides (minimal — most styles live in index.css) */
+.app-container {
+  animation: fadeIn 0.5s ease-out;
+}

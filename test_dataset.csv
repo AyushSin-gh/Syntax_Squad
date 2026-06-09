@@ -1,0 +1,18 @@
+purchase_id,customer_name,email,age,purchase_date,amount_spent,category,country
+1001,John Doe,john.doe@example.com,29,2026-01-15,120.50,Electronics,United States
+1002,Jane Smith,jane.smith@example.com,,2026/01/16,450.00,Fashion,United States
+1003,Bob Johnson,bob.j@example.com,42,17-Jan-2026,89.99,home_decor,Canada
+1004,Alice Brown,alice.b@example.com,35,,15.00,Electronics,Canada
+1005,Charlie Green,charlie.g@example.com,23,2026-01-19,300.00,Fashion,United Kingdom
+1005,Charlie Green,charlie.g@example.com,23,2026-01-19,300.00,Fashion,United Kingdom
+1006,David Wright,david.w@example.com,31,2026-01-20,75.50,electronics,United States
+1007,Emma Stone,emma.s@example.com,29,2026-01-21,,Fashion,United States
+1008,Frank Miller,frank.m@example.com,,2026-01-22,110.00,home_decor,Canada
+1009,Grace Davis,grace.d@example.com,26,2026-01-23,45.00,,Germany
+1010,Henry Wilson,henry.w@example.com,51,2026-01-24,620.00,Electronics,Germany
+1011,Isabella Taylor,isabella.t@example.com,38,2026-01-25,95.25,Fashion,United Kingdom
+1012,Jack Thomas,jack.t@example.com,22,2026-01-26,18.00,home_decor,United Kingdom
+1013,Kelly White,kelly.w@example.com,45,2026-01-27,150.00,Electronics,
+1014,Liam Harris,liam.h@example.com,33,2026-01-28,320.50,Fashion,United States
+1014,Liam Harris,liam.h@example.com,33,2026-01-28,320.50,Fashion,United States
+1015,Mia Martin,mia.m@example.com,27,2026-01-29,85.00,Home_decor,Canada
