@@ -6,3 +6,7 @@ openpyxl
 groq
 requests
 python-dotenv
+crewai
+langchain
+langchain-openai
+openai
